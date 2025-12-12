@@ -1,3 +1,4 @@
+HEAD
 # JobAccess - Inclusive Job Portal for Disabled People
 
 A comprehensive frontend application built with React, Vite, and Tailwind CSS that provides an inclusive job portal specifically designed for people with disabilities.
@@ -174,3 +175,6 @@ This project is licensed under the MIT License.
 - Built with accessibility-first principles
 - Designed for inclusive employment opportunities
 - Inspired by the need for equal workplace access
+
+[![Review Assignment Due Date](https://classroom.github.com/assets/deadline-readme-button-22041afd0340ce965d47ae6ef1cefeee28c7c493a6346c4f15d667ab976d596c.svg)](https://classroom.github.com/a/kHcTVVd1)
+ 02d7f90c3c29091bd67bc6cff51860f6e1344f7a
