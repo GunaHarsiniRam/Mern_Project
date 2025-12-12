@@ -1,0 +1,92 @@
+[
+  {
+    "id": 1,
+    "name": "TechCorp Inc",
+    "rating": 5,
+    "location": "San Francisco, CA",
+    "employees": "1000+",
+    "features": ["Wheelchair Accessible", "Remote Work Available", "Screen Reader Compatible", "Has Sign-Language Interpreter"],
+    "description": "Leading technology company committed to inclusive employment."
+  },
+  {
+    "id": 2,
+    "name": "Design Studio",
+    "rating": 4,
+    "location": "New York, NY",
+    "employees": "50-100",
+    "features": ["Wheelchair Accessible", "Remote Work Available"],
+    "description": "Creative design agency focused on accessible user experiences."
+  },
+  {
+    "id": 3,
+    "name": "Analytics Pro",
+    "rating": 4,
+    "location": "Chicago, IL",
+    "employees": "200-500",
+    "features": ["Screen Reader Compatible", "Remote Work Available"],
+    "description": "Data analytics company with flexible work arrangements."
+  },
+  {
+    "id": 4,
+    "name": "HelpDesk Solutions",
+    "rating": 5,
+    "location": "Remote",
+    "employees": "100-200",
+    "features": ["Remote Work Available", "Has Sign-Language Interpreter", "Screen Reader Compatible"],
+    "description": "Customer support company specializing in accessible communication."
+  },
+  {
+    "id": 5,
+    "name": "InnovateTech",
+    "rating": 4,
+    "location": "San Francisco, CA",
+    "employees": "500-1000",
+    "features": ["Wheelchair Accessible", "Screen Reader Compatible"],
+    "description": "Innovative software company with accessible workplace design."
+  },
+  {
+    "id": 6,
+    "name": "Media House",
+    "rating": 3,
+    "location": "Austin, TX",
+    "employees": "50-100",
+    "features": ["Remote Work Available"],
+    "description": "Content creation company with flexible scheduling options."
+  },
+  {
+    "id": 7,
+    "name": "Agile Solutions",
+    "rating": 4,
+    "location": "Boston, MA",
+    "employees": "200-500",
+    "features": ["Wheelchair Accessible", "Screen Reader Compatible"],
+    "description": "Project management consultancy with inclusive practices."
+  },
+  {
+    "id": 8,
+    "name": "Brand Builders",
+    "rating": 3,
+    "location": "Remote",
+    "employees": "100-200",
+    "features": ["Remote Work Available", "Has Sign-Language Interpreter"],
+    "description": "Marketing agency with diverse communication support."
+  },
+  {
+    "id": 9,
+    "name": "TestPro Inc",
+    "rating": 5,
+    "location": "Seattle, WA",
+    "employees": "100-200",
+    "features": ["Wheelchair Accessible", "Screen Reader Compatible", "Remote Work Available"],
+    "description": "Quality assurance company specializing in accessibility testing."
+  },
+  {
+    "id": 10,
+    "name": "People First",
+    "rating": 5,
+    "location": "Denver, CO",
+    "employees": "50-100",
+    "features": ["Wheelchair Accessible", "Has Sign-Language Interpreter", "Screen Reader Compatible", "Remote Work Available"],
+    "description": "HR consultancy dedicated to inclusive workplace practices."
+  }
+]

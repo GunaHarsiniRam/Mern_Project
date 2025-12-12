@@ -1,0 +1,122 @@
+[
+  {
+    "id": 1,
+    "title": "Frontend Developer",
+    "company": "TechCorp Inc",
+    "location": "Remote",
+    "salary": "$70,000 - $90,000",
+    "type": "Full-time",
+    "description": "We're looking for a passionate frontend developer to join our inclusive team.",
+    "requirements": ["React", "JavaScript", "CSS", "Accessibility"],
+    "accessibility": ["Visual impairment", "Screen reader compatible", "Remote work"],
+    "posted": "2024-01-15"
+  },
+  {
+    "id": 2,
+    "title": "UX Designer",
+    "company": "Design Studio",
+    "location": "New York, NY",
+    "salary": "$65,000 - $85,000",
+    "type": "Full-time",
+    "description": "Create inclusive and accessible user experiences for diverse users.",
+    "requirements": ["Figma", "User Research", "Accessibility Design"],
+    "accessibility": ["Wheelchair accessible", "Neurodivergent friendly"],
+    "posted": "2024-01-14"
+  },
+  {
+    "id": 3,
+    "title": "Data Analyst",
+    "company": "Analytics Pro",
+    "location": "Chicago, IL",
+    "salary": "$60,000 - $75,000",
+    "type": "Part-time",
+    "description": "Analyze data to drive business decisions in an inclusive environment.",
+    "requirements": ["Python", "SQL", "Excel"],
+    "accessibility": ["Visual impairment", "Flexible hours"],
+    "posted": "2024-01-13"
+  },
+  {
+    "id": 4,
+    "title": "Customer Support Specialist",
+    "company": "HelpDesk Solutions",
+    "location": "Remote",
+    "salary": "$45,000 - $55,000",
+    "type": "Full-time",
+    "description": "Provide excellent customer support with sign language capabilities.",
+    "requirements": ["Communication", "Problem Solving", "Sign Language"],
+    "accessibility": ["Hearing impairment", "Sign language support", "Remote work"],
+    "posted": "2024-01-12"
+  },
+  {
+    "id": 5,
+    "title": "Software Engineer",
+    "company": "InnovateTech",
+    "location": "San Francisco, CA",
+    "salary": "$90,000 - $120,000",
+    "type": "Full-time",
+    "description": "Build scalable software solutions in an accessible workplace.",
+    "requirements": ["Java", "Spring Boot", "REST APIs"],
+    "accessibility": ["Wheelchair accessible", "Screen reader compatible"],
+    "posted": "2024-01-11"
+  },
+  {
+    "id": 6,
+    "title": "Content Writer",
+    "company": "Media House",
+    "location": "Austin, TX",
+    "salary": "$50,000 - $65,000",
+    "type": "Part-time",
+    "description": "Create engaging content with focus on accessibility and inclusion.",
+    "requirements": ["Writing", "SEO", "Content Strategy"],
+    "accessibility": ["Neurodivergent friendly", "Flexible schedule"],
+    "posted": "2024-01-10"
+  },
+  {
+    "id": 7,
+    "title": "Project Manager",
+    "company": "Agile Solutions",
+    "location": "Boston, MA",
+    "salary": "$80,000 - $100,000",
+    "type": "Full-time",
+    "description": "Lead diverse teams in an inclusive project management role.",
+    "requirements": ["Agile", "Scrum", "Leadership"],
+    "accessibility": ["Wheelchair accessible", "Visual impairment support"],
+    "posted": "2024-01-09"
+  },
+  {
+    "id": 8,
+    "title": "Marketing Coordinator",
+    "company": "Brand Builders",
+    "location": "Remote",
+    "salary": "$55,000 - $70,000",
+    "type": "Full-time",
+    "description": "Coordinate marketing campaigns with accessibility in mind.",
+    "requirements": ["Digital Marketing", "Social Media", "Analytics"],
+    "accessibility": ["Remote work", "Hearing impairment support"],
+    "posted": "2024-01-08"
+  },
+  {
+    "id": 9,
+    "title": "Quality Assurance Tester",
+    "company": "TestPro Inc",
+    "location": "Seattle, WA",
+    "salary": "$60,000 - $75,000",
+    "type": "Full-time",
+    "description": "Ensure software quality with focus on accessibility testing.",
+    "requirements": ["Testing", "Automation", "Accessibility Testing"],
+    "accessibility": ["Visual impairment", "Screen reader compatible"],
+    "posted": "2024-01-07"
+  },
+  {
+    "id": 10,
+    "title": "HR Specialist",
+    "company": "People First",
+    "location": "Denver, CO",
+    "salary": "$65,000 - $80,000",
+    "type": "Full-time",
+    "description": "Support inclusive hiring practices and employee development.",
+    "requirements": ["HR Management", "Recruitment", "Diversity & Inclusion"],
+    "accessibility": ["Wheelchair accessible", "Neurodivergent friendly"],
+    "posted": "2024-01-06"
+  }
+]
