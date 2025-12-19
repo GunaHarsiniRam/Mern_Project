@@ -1,15 +1,33 @@
+import { useState } from 'react'
 import { Link, useLocation } from 'react-router-dom'
+import { useAuth } from '../context/AuthContext'
+import LoginModal from './LoginModal'
+import RegisterModal from './RegisterModal'
 
 const Header = () => {
   const location = useLocation()
+  const { user, isAuthenticated, isAdmin, logout } = useAuth()
+  const [showLoginModal, setShowLoginModal] = useState(false)
+  const [showRegisterModal, setShowRegisterModal] = useState(false)
 
   const navItems = [
     { path: '/', label: 'Home' },
     { path: '/jobs', label: 'Jobs' },
     { path: '/resume-builder', label: 'Resume Builder' },
     { path: '/sign-language', label: 'Sign Language' },
-    { path: '/company-ratings', label: 'Ratings' }
+    { path: '/company-ratings', label: 'Ratings' },
+    ...(isAdmin ? [{ path: '/admin', label: 'Admin' }] : [])
   ]
+
+  const switchToRegister = () => {
+    setShowLoginModal(false)
+    setShowRegisterModal(true)
+  }
+
+  const switchToLogin = () => {
+    setShowRegisterModal(false)
+    setShowLoginModal(true)
+  }
 
   return (
     <header className="bg-white shadow-sm border-b">
@@ -39,19 +57,51 @@ const Header = () => {
             ))}
           </div>
 
-          <div className="md:hidden">
-            <button
-              type="button"
-              className="text-gray-700 hover:text-primary p-2"
-              aria-label="Open mobile menu"
-            >
-              <svg className="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M4 6h16M4 12h16M4 18h16" />
-              </svg>
-            </button>
+          <div className="flex items-center space-x-4">
+            {isAuthenticated ? (
+              <div className="flex items-center space-x-4">
+                <span className="text-sm text-gray-700">
+                  Welcome, {user?.name}
+                  {isAdmin && <span className="ml-1 text-xs bg-red-100 text-red-800 px-2 py-1 rounded-full">Admin</span>}
+                </span>
+                <button
+                  onClick={logout}
+                  className="text-sm text-gray-700 hover:text-primary"
+                >
+                  Logout
+                </button>
+              </div>
+            ) : (
+              <div className="flex items-center space-x-2">
+                <button
+                  onClick={() => setShowLoginModal(true)}
+                  className="text-sm text-gray-700 hover:text-primary px-3 py-2"
+                >
+                  Login
+                </button>
+                <button
+                  onClick={() => setShowRegisterModal(true)}
+                  className="btn-primary text-sm px-4 py-2"
+                >
+                  Register
+                </button>
+              </div>
+            )}
           </div>
         </div>
       </nav>
+      
+      <LoginModal
+        isOpen={showLoginModal}
+        onClose={() => setShowLoginModal(false)}
+        switchToRegister={switchToRegister}
+      />
+      
+      <RegisterModal
+        isOpen={showRegisterModal}
+        onClose={() => setShowRegisterModal(false)}
+        switchToLogin={switchToLogin}
+      />
     </header>
   )
 }

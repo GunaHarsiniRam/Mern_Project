@@ -1,6 +1,8 @@
-import { useState } from 'react'
+import { useState, useEffect } from 'react'
 import html2canvas from 'html2canvas'
 import jsPDF from 'jspdf'
+import { resumeAPI } from '../services/api'
+import { useAuth } from '../context/AuthContext'
 
 const ResumeBuilder = () => {
   const [currentStep, setCurrentStep] = useState(1)
@@ -16,6 +18,57 @@ const ResumeBuilder = () => {
     education: [],
     accommodations: ''
   })
+  const [loading, setLoading] = useState(false)
+  const [saveStatus, setSaveStatus] = useState('')
+  const { user, isAuthenticated } = useAuth()
+
+  useEffect(() => {
+    if (isAuthenticated && user) {
+      loadExistingResume()
+      // Pre-fill with user data
+      setResumeData(prev => ({
+        ...prev,
+        personalInfo: {
+          ...prev.personalInfo,
+          name: user.name || '',
+          email: user.email || ''
+        }
+      }))
+    }
+  }, [isAuthenticated, user])
+
+  const loadExistingResume = async () => {
+    try {
+      const response = await resumeAPI.getMyResume()
+      if (response.data.resume) {
+        setResumeData(response.data.resume)
+      }
+    } catch (error) {
+      // No existing resume, that's fine
+      console.log('No existing resume found')
+    }
+  }
+
+  const saveResume = async () => {
+    if (!isAuthenticated) {
+      setSaveStatus('Please login to save your resume')
+      return
+    }
+
+    setLoading(true)
+    setSaveStatus('Saving...')
+    
+    try {
+      await resumeAPI.createOrUpdateResume(resumeData)
+      setSaveStatus('Resume saved successfully!')
+      setTimeout(() => setSaveStatus(''), 3000)
+    } catch (error) {
+      setSaveStatus('Failed to save resume')
+      setTimeout(() => setSaveStatus(''), 3000)
+    } finally {
+      setLoading(false)
+    }
+  }
 
   const [newSkill, setNewSkill] = useState('')
   const [newExperience, setNewExperience] = useState({
@@ -419,17 +472,48 @@ const ResumeBuilder = () => {
             
             {currentStep < steps.length ? (
               <button
-                onClick={() => setCurrentStep(Math.min(steps.length, currentStep + 1))}
+                onClick={() => {
+                  setCurrentStep(Math.min(steps.length, currentStep + 1))
+                  if (isAuthenticated) saveResume()
+                }}
                 className="btn-primary"
+                disabled={loading}
               >
-                Next
+                {loading ? 'Saving...' : 'Next'}
               </button>
             ) : (
-              <button onClick={downloadPDF} className="btn-primary">
-                Download PDF
-              </button>
+              <div className="flex gap-2">
+                {isAuthenticated && (
+                  <button 
+                    onClick={saveResume} 
+                    className="btn-secondary"
+                    disabled={loading}
+                  >
+                    {loading ? 'Saving...' : 'Save Resume'}
+                  </button>
+                )}
+                <button onClick={downloadPDF} className="btn-primary">
+                  Download PDF
+                </button>
+              </div>
             )}
           </div>
+          
+          {saveStatus && (
+            <div className={`mt-4 p-3 rounded-lg text-sm ${
+              saveStatus.includes('success') ? 'bg-green-50 text-green-700' : 
+              saveStatus.includes('Failed') ? 'bg-red-50 text-red-700' : 
+              'bg-blue-50 text-blue-700'
+            }`}>
+              {saveStatus}
+            </div>
+          )}
+          
+          {!isAuthenticated && (
+            <div className="mt-4 p-3 bg-yellow-50 text-yellow-700 rounded-lg text-sm">
+              💡 Login to save your resume and access it from any device!
+            </div>
+          )}
         </div>
 
         {/* Preview Section */}

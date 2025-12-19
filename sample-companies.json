@@ -1,0 +1,250 @@
+[
+  {
+    "name": "TechCorp Inc",
+    "description": "Leading technology company committed to inclusive employment and accessibility innovation.",
+    "website": "https://techcorp.com",
+    "location": {
+      "headquarters": "San Francisco, CA",
+      "offices": ["New York, NY", "Austin, TX", "Seattle, WA"]
+    },
+    "size": "1000+",
+    "industry": "Technology",
+    "accessibilityRating": 5,
+    "accessibilityFeatures": ["Wheelchair Accessible", "Remote Work Available", "Screen Reader Compatible", "Has Sign-Language Interpreter"],
+    "inclusionPolicies": [
+      {
+        "title": "Accessibility First",
+        "description": "All products and workspaces designed with accessibility in mind"
+      }
+    ],
+    "accommodationProcess": "We provide comprehensive accommodations including assistive technology, flexible schedules, and workspace modifications.",
+    "diversityStats": {
+      "disabilityEmploymentRate": 15,
+      "accessibilityTrainingProvided": true,
+      "inclusionOfficer": true
+    },
+    "verified": true,
+    "contactInfo": {
+      "email": "hr@techcorp.com",
+      "phone": "+1-555-0123",
+      "hrContact": "Jane Smith"
+    }
+  },
+  {
+    "name": "Design Studio",
+    "description": "Creative design agency focused on accessible user experiences and inclusive design practices.",
+    "website": "https://designstudio.com",
+    "location": {
+      "headquarters": "New York, NY",
+      "offices": ["Los Angeles, CA", "Chicago, IL"]
+    },
+    "size": "51-200",
+    "industry": "Design",
+    "accessibilityRating": 4,
+    "accessibilityFeatures": ["Wheelchair Accessible", "Remote Work Available"],
+    "inclusionPolicies": [
+      {
+        "title": "Inclusive Design",
+        "description": "Every project considers accessibility from the start"
+      }
+    ],
+    "accommodationProcess": "We work with employees to provide necessary accommodations and flexible work arrangements.",
+    "diversityStats": {
+      "disabilityEmploymentRate": 12,
+      "accessibilityTrainingProvided": true,
+      "inclusionOfficer": false
+    },
+    "verified": true,
+    "contactInfo": {
+      "email": "careers@designstudio.com",
+      "phone": "+1-555-0124"
+    }
+  },
+  {
+    "name": "Analytics Pro",
+    "description": "Data analytics company with flexible work arrangements and accessibility-focused culture.",
+    "website": "https://analyticspro.com",
+    "location": {
+      "headquarters": "Chicago, IL",
+      "offices": ["Remote"]
+    },
+    "size": "201-500",
+    "industry": "Analytics",
+    "accessibilityRating": 4,
+    "accessibilityFeatures": ["Screen Reader Compatible", "Remote Work Available"],
+    "accommodationProcess": "Flexible accommodations including remote work, assistive software, and modified schedules.",
+    "diversityStats": {
+      "disabilityEmploymentRate": 10,
+      "accessibilityTrainingProvided": true,
+      "inclusionOfficer": true
+    },
+    "verified": false,
+    "contactInfo": {
+      "email": "jobs@analyticspro.com"
+    }
+  },
+  {
+    "name": "HelpDesk Solutions",
+    "description": "Customer support company specializing in accessible communication and sign language services.",
+    "website": "https://helpdesksolutions.com",
+    "location": {
+      "headquarters": "Remote",
+      "offices": ["Distributed"]
+    },
+    "size": "101-200",
+    "industry": "Customer Service",
+    "accessibilityRating": 5,
+    "accessibilityFeatures": ["Remote Work Available", "Has Sign-Language Interpreter", "Screen Reader Compatible"],
+    "accommodationProcess": "Comprehensive support including sign language interpreters, assistive technology, and flexible schedules.",
+    "diversityStats": {
+      "disabilityEmploymentRate": 25,
+      "accessibilityTrainingProvided": true,
+      "inclusionOfficer": true
+    },
+    "verified": true,
+    "contactInfo": {
+      "email": "careers@helpdesksolutions.com",
+      "phone": "+1-555-0125"
+    }
+  },
+  {
+    "name": "InnovateTech",
+    "description": "Innovative software company with accessible workplace design and inclusive culture.",
+    "website": "https://innovatetech.com",
+    "location": {
+      "headquarters": "San Francisco, CA",
+      "offices": ["Portland, OR", "Denver, CO"]
+    },
+    "size": "501-1000",
+    "industry": "Software",
+    "accessibilityRating": 4,
+    "accessibilityFeatures": ["Wheelchair Accessible", "Screen Reader Compatible"],
+    "accommodationProcess": "Modern accessible facilities with assistive technology and accommodation support.",
+    "diversityStats": {
+      "disabilityEmploymentRate": 8,
+      "accessibilityTrainingProvided": true,
+      "inclusionOfficer": true
+    },
+    "verified": true,
+    "contactInfo": {
+      "email": "hr@innovatetech.com"
+    }
+  },
+  {
+    "name": "Media House",
+    "description": "Content creation company with flexible scheduling options and neurodivergent-friendly policies.",
+    "website": "https://mediahouse.com",
+    "location": {
+      "headquarters": "Austin, TX",
+      "offices": ["Nashville, TN"]
+    },
+    "size": "51-100",
+    "industry": "Media",
+    "accessibilityRating": 3,
+    "accessibilityFeatures": ["Remote Work Available"],
+    "accommodationProcess": "Flexible work arrangements and quiet workspace options available.",
+    "diversityStats": {
+      "disabilityEmploymentRate": 5,
+      "accessibilityTrainingProvided": false,
+      "inclusionOfficer": false
+    },
+    "verified": false,
+    "contactInfo": {
+      "email": "jobs@mediahouse.com"
+    }
+  },
+  {
+    "name": "Agile Solutions",
+    "description": "Project management consultancy with inclusive practices and accessibility expertise.",
+    "website": "https://agilesolutions.com",
+    "location": {
+      "headquarters": "Boston, MA",
+      "offices": ["Philadelphia, PA", "Washington, DC"]
+    },
+    "size": "201-500",
+    "industry": "Consulting",
+    "accessibilityRating": 4,
+    "accessibilityFeatures": ["Wheelchair Accessible", "Screen Reader Compatible"],
+    "accommodationProcess": "Comprehensive accommodation program with dedicated support team.",
+    "diversityStats": {
+      "disabilityEmploymentRate": 12,
+      "accessibilityTrainingProvided": true,
+      "inclusionOfficer": true
+    },
+    "verified": true,
+    "contactInfo": {
+      "email": "careers@agilesolutions.com"
+    }
+  },
+  {
+    "name": "Brand Builders",
+    "description": "Marketing agency with diverse communication support and inclusive team culture.",
+    "website": "https://brandbuilders.com",
+    "location": {
+      "headquarters": "Remote",
+      "offices": ["Distributed"]
+    },
+    "size": "101-200",
+    "industry": "Marketing",
+    "accessibilityRating": 3,
+    "accessibilityFeatures": ["Remote Work Available", "Has Sign-Language Interpreter"],
+    "accommodationProcess": "Remote-first culture with communication accommodations and flexible schedules.",
+    "diversityStats": {
+      "disabilityEmploymentRate": 7,
+      "accessibilityTrainingProvided": true,
+      "inclusionOfficer": false
+    },
+    "verified": false,
+    "contactInfo": {
+      "email": "hr@brandbuilders.com"
+    }
+  },
+  {
+    "name": "TestPro Inc",
+    "description": "Quality assurance company specializing in accessibility testing and inclusive software validation.",
+    "website": "https://testpro.com",
+    "location": {
+      "headquarters": "Seattle, WA",
+      "offices": ["San Jose, CA", "Portland, OR"]
+    },
+    "size": "101-200",
+    "industry": "Software Testing",
+    "accessibilityRating": 5,
+    "accessibilityFeatures": ["Wheelchair Accessible", "Screen Reader Compatible", "Remote Work Available"],
+    "accommodationProcess": "Specialized in accessibility testing with comprehensive accommodation support.",
+    "diversityStats": {
+      "disabilityEmploymentRate": 20,
+      "accessibilityTrainingProvided": true,
+      "inclusionOfficer": true
+    },
+    "verified": true,
+    "contactInfo": {
+      "email": "careers@testpro.com",
+      "phone": "+1-555-0126"
+    }
+  },
+  {
+    "name": "People First",
+    "description": "HR consultancy dedicated to inclusive workplace practices and disability employment advocacy.",
+    "website": "https://peoplefirst.com",
+    "location": {
+      "headquarters": "Denver, CO",
+      "offices": ["Salt Lake City, UT", "Phoenix, AZ"]
+    },
+    "size": "51-100",
+    "industry": "Human Resources",
+    "accessibilityRating": 5,
+    "accessibilityFeatures": ["Wheelchair Accessible", "Has Sign-Language Interpreter", "Screen Reader Compatible", "Remote Work Available"],
+    "accommodationProcess": "Leading experts in workplace accommodations with comprehensive support programs.",
+    "diversityStats": {
+      "disabilityEmploymentRate": 30,
+      "accessibilityTrainingProvided": true,
+      "inclusionOfficer": true
+    },
+    "verified": true,
+    "contactInfo": {
+      "email": "careers@peoplefirst.com",
+      "phone": "+1-555-0127"
+    }
+  }
+]

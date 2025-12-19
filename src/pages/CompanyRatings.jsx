@@ -1,5 +1,5 @@
 import { useState, useEffect } from 'react'
-import companiesData from '../mock/companies.json'
+import { companiesAPI } from '../services/api'
 
 const CompanyRatings = () => {
   const [companies, setCompanies] = useState([])
@@ -15,21 +15,31 @@ const CompanyRatings = () => {
   ]
 
   useEffect(() => {
-    setCompanies(companiesData)
+    fetchCompanies()
   }, [])
+
+  const fetchCompanies = async () => {
+    try {
+      const response = await companiesAPI.getAllCompanies()
+      setCompanies(response.data.companies || [])
+    } catch (error) {
+      console.error('Failed to fetch companies:', error)
+      setCompanies([])
+    }
+  }
 
   const filteredAndSortedCompanies = companies
     .filter(company => 
-      filterFeature === 'All' || company.features.includes(filterFeature)
+      filterFeature === 'All' || (company.accessibilityFeatures || company.features || []).includes(filterFeature)
     )
     .sort((a, b) => {
       switch (sortBy) {
         case 'rating':
-          return b.rating - a.rating
+          return (b.accessibilityRating || b.rating) - (a.accessibilityRating || a.rating)
         case 'name':
           return a.name.localeCompare(b.name)
         case 'employees':
-          return b.employees.localeCompare(a.employees)
+          return (b.size || b.employees || '').localeCompare(a.size || a.employees || '')
         default:
           return 0
       }
@@ -120,15 +130,15 @@ const CompanyRatings = () => {
                 <h3 className="text-lg font-semibold text-gray-900 mb-1">
                   {company.name}
                 </h3>
-                <p className="text-sm text-gray-600">{company.location}</p>
-                <p className="text-sm text-gray-500">{company.employees} employees</p>
+                <p className="text-sm text-gray-600">{company.location?.headquarters || company.location}</p>
+                <p className="text-sm text-gray-500">{company.size || company.employees} employees</p>
               </div>
               <div className="text-right">
                 <div className="flex items-center mb-1">
-                  {renderStars(company.rating)}
+                  {renderStars(company.accessibilityRating || company.rating)}
                 </div>
                 <span className="text-sm font-medium text-gray-700">
-                  {company.rating}/5
+                  {company.accessibilityRating || company.rating}/5
                 </span>
               </div>
             </div>
@@ -144,7 +154,7 @@ const CompanyRatings = () => {
                 Accessibility Features:
               </h4>
               <div className="space-y-1">
-                {company.features.map((feature, index) => (
+                {(company.accessibilityFeatures || company.features || []).map((feature, index) => (
                   <div key={index} className="flex items-center text-sm text-gray-700">
                     <span className="mr-2">{getFeatureIcon(feature)}</span>
                     {feature}

@@ -9,7 +9,7 @@ const JobCard = ({ job }) => {
           <p className="text-gray-600">{job.company}</p>
         </div>
         <span className="text-sm bg-green-100 text-green-800 px-2 py-1 rounded-full">
-          {job.type}
+          {job.jobType || job.type}
         </span>
       </div>
       
@@ -25,14 +25,14 @@ const JobCard = ({ job }) => {
           <svg className="w-4 h-4 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
             <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 1v8m0 0v1m0-1c-1.11 0-2.08-.402-2.599-1" />
           </svg>
-          {job.salary}
+          {job.salaryRange || job.salary || 'Salary not specified'}
         </div>
       </div>
       
       <div className="mb-4">
         <p className="text-sm text-gray-500 mb-2">Accessibility Features:</p>
         <div className="flex flex-wrap gap-1">
-          {job.accessibility.map((feature, index) => (
+          {(job.accessibilityFeatures || job.accessibility || []).map((feature, index) => (
             <span
               key={index}
               className="text-xs bg-blue-100 text-blue-800 px-2 py-1 rounded-full"
@@ -41,12 +41,32 @@ const JobCard = ({ job }) => {
             </span>
           ))}
         </div>
+        
+        {job.matchReasons && job.matchReasons.length > 0 && (
+          <div className="mt-2">
+            <p className="text-sm text-green-600 mb-1">Why this matches you:</p>
+            <ul className="text-xs text-green-700 space-y-1">
+              {job.matchReasons.map((reason, index) => (
+                <li key={index}>• {reason}</li>
+              ))}
+            </ul>
+          </div>
+        )}
       </div>
       
       <div className="flex justify-between items-center">
-        <span className="text-sm text-gray-500">Posted {job.posted}</span>
+        <div className="flex flex-col items-start">
+          <span className="text-sm text-gray-500">
+            Posted {job.posted || new Date(job.createdAt).toLocaleDateString()}
+          </span>
+          {job.recommendationScore && (
+            <span className="text-xs bg-green-100 text-green-800 px-2 py-1 rounded-full mt-1">
+              {Math.round(job.recommendationScore)}% match
+            </span>
+          )}
+        </div>
         <Link
-          to={`/jobs/${job.id}`}
+          to={`/jobs/${job._id || job.id}`}
           className="btn-primary text-sm px-4 py-2"
         >
           View Details
